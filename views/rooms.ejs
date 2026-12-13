@@ -36,7 +36,7 @@
               </tr>
               <tr>
                 <th>最大人数 (2～10)</th>
-                <td><input name="maxSockets" type="number" value="2" min="2" max="10" autocomplete="off" autocorrect="off"></td>
+                <td><input name="maxPlayers" type="number" value="2" min="2" max="10" autocomplete="off" autocorrect="off"></td>
               </tr>
               <tr hidden>
                 <th>Token</th>
@@ -65,7 +65,7 @@
             <h5 class="card-title"><%= room.name %></h5>
 
             <p class="card-text mb-1">
-              <%= room.sockets.length %> 人が参加中
+              <%= room.players.length %> 人が参加中
             </p>
 
             <small class="text-muted d-block mb-3">
